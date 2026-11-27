@@ -78,6 +78,8 @@ Bei ausdrücklich gewünschter Modellanpassung die passenden [Modellhinweise](re
 - **Pfad, den das Ziel nicht öffnen kann.** Modelle im Webchat haben keinen
   Zugriff auf lokale Dateien.
 - **Grenzen als Wunschliste.** Jede Zeile ohne Grund wird gestrichen.
+- **Prüfgewinn behaupten.** Die 2.0 ist erst besser, wenn sie an echten
+  Rohinputs gegen die 1.0 gewonnen hat.
 
 ## Beispiele
 
